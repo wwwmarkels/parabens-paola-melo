@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PARABÉNS, PAOLA MELO! 🎉</title>
+<meta name="description" content="Um sitezinho fofo de parabéns para a Paola Melo — com confete, dois frajolas, guacamole e muito roxo.">
+<meta property="og:title" content="PARABÉNS, PAOLA MELO! 🎉">
+<meta property="og:description" content="Aperta o botão e vê o que explode.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎉</text></svg>">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --cream:#FFF6EC; --ink:#3A2E4A;
+  --pink:#FF9EC4; --pink-soft:#FFD9E8;
+  --lilac:#B89CFF; --lilac-soft:#E7DEFF; --grape:#7B5BD6;
+  --mint:#8FE0C4; --mint-soft:#D6F5EA;
+  --peach:#FFC48C; --sun:#FFD95C;
+  --avo:#9CC75A; --avo-dark:#6FA03C; --pit:#C08A4A;
+  --shadow:6px 6px 0 var(--ink);
+  --shadow-sm:4px 4px 0 var(--ink);
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{max-width:100%;overflow-x:hidden}
+html{scroll-behavior:smooth}
+body{
+  background:var(--cream); color:var(--ink);
+  font-family:'Quicksand',system-ui,sans-serif; font-weight:600;
+  line-height:1.6; -webkit-font-smoothing:antialiased;
+  position:relative; min-height:100vh;
+}
+::selection{background:var(--lilac);color:#fff}
+
+/* ---------- Fundo: bolhas pastel ---------- */
+.blobs{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.55}
+.b1{width:46vw;height:46vw;background:var(--pink-soft);top:-8vw;left:-10vw;animation:drift 22s ease-in-out infinite}
+.b2{width:40vw;height:40vw;background:var(--lilac-soft);top:36vh;right:-12vw;animation:drift 27s ease-in-out infinite reverse}
+.b3{width:38vw;height:38vw;background:var(--mint-soft);bottom:-10vw;left:18vw;animation:drift 31s ease-in-out infinite}
+@keyframes drift{0%,100%{transform:translate(0,0) scale(1)}33%{transform:translate(4vw,-3vh) scale(1.08)}66%{transform:translate(-3vw,4vh) scale(.95)}}
+
+/* ---------- Confete ---------- */
+#confetti{position:fixed;inset:0;z-index:60;pointer-events:none}
+
+/* ---------- Decoração flutuante ---------- */
+.floaty{position:fixed;z-index:1;pointer-events:none;font-size:1.6rem;opacity:0;animation:rise linear infinite}
+@keyframes rise{
+  0%{transform:translateY(10vh) rotate(0deg) scale(.7);opacity:0}
+  12%{opacity:.85}
+  88%{opacity:.85}
+  100%{transform:translateY(-115vh) rotate(380deg) scale(1.05);opacity:0}
+}
+
+/* ---------- Layout ---------- */
+.wrap{position:relative;z-index:2;max-width:1120px;margin:0 auto;padding:0 20px}
+section{padding:72px 0;position:relative}
+@media(max-width:640px){section{padding:54px 0}}
+
+/* ---------- Tipografia ---------- */
+.display{font-family:'Baloo 2',cursive;font-weight:800;line-height:1.02;letter-spacing:-.01em}
+h2.display{font-size:clamp(1.9rem,6vw,3.1rem);text-align:center}
+.eyebrow{
+  font-family:'Baloo 2',cursive;font-weight:700;font-size:.8rem;
+  text-transform:uppercase;letter-spacing:.18em;color:var(--grape);
+  text-align:center;display:block;margin-bottom:10px;
+}
+p.lead{font-size:clamp(1rem,2.6vw,1.16rem);text-align:center;max-width:36rem;margin:14px auto 0;color:#5B4A6E}
+
+/* ---------- Cartões chapados ---------- */
+.card{
+  background:#fff;border:3.5px solid var(--ink);border-radius:34px;
+  box-shadow:var(--shadow);padding:30px;position:relative;
+}
+.card.tilt-l{transform:rotate(-1.6deg)}
+.card.tilt-r{transform:rotate(1.6deg)}
+
+/* ---------- Botão ---------- */
+.btn{
+  font-family:'Baloo 2',cursive;font-weight:800;
+  font-size:clamp(1.05rem,3.4vw,1.35rem);
+  background:var(--pink);color:var(--ink);
+  border:3.5px solid var(--ink);border-radius:999px;
+  padding:16px 38px;cursor:pointer;box-shadow:var(--shadow);
+  transition:transform .14s ease, box-shadow .14s ease, background .25s ease;
+  display:inline-flex;align-items:center;gap:10px;
+}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--ink);background:#FFB4D2}
+.btn:active{transform:translate(6px,6px);box-shadow:0 0 0 var(--ink)}
+.btn:focus-visible{outline:3px dashed var(--grape);outline-offset:5px}
+.btn.lilac{background:var(--lilac)}
+.btn.lilac:hover{background:#C8B2FF}
+
+/* ---------- Animações ---------- */
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+@keyframes floatS{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes wobble{0%,100%{transform:rotate(-2.5deg)}50%{transform:rotate(2.5deg)}}
+@keyframes letterPop{0%,100%{transform:translateY(0) rotate(0)}30%{transform:translateY(-14px) rotate(-5deg)}60%{transform:translateY(0) rotate(3deg)}}
+@keyframes blink{0%,91%,100%{transform:scaleY(1)}94%,96%{transform:scaleY(.08)}}
+@keyframes tailSwish{0%,100%{transform:rotate(-9deg)}50%{transform:rotate(11deg)}}
+@keyframes sparkle{0%,100%{opacity:.25;transform:scale(.65)}50%{opacity:1;transform:scale(1.2)}}
+@keyframes beat{0%,100%{transform:scale(1)}18%{transform:scale(1.18)}36%{transform:scale(1)}54%{transform:scale(1.12)}}
+@keyframes shake{0%,100%{transform:translate(0,0)}20%{transform:translate(-7px,3px)}40%{transform:translate(6px,-4px)}60%{transform:translate(-5px,-3px)}80%{transform:translate(4px,4px)}}
+@keyframes spinSlow{to{transform:rotate(360deg)}}
+@keyframes beamPulse{0%,100%{opacity:.18}50%{opacity:.45}}
+@keyframes steam{0%{transform:translateY(0) scale(1);opacity:0}25%{opacity:.7}100%{transform:translateY(-26px) scale(1.5);opacity:0}}
+
+.float{animation:float 4.4s ease-in-out infinite}
+.float-s{animation:floatS 3.2s ease-in-out infinite}
+.wob{animation:wobble 3.6s ease-in-out infinite;transform-origin:50% 90%}
+.shake{animation:shake .5s ease-in-out}
+
+/* ---------- Herói ---------- */
+.hero{padding-top:clamp(28px,5vh,62px);padding-bottom:48px;text-align:center}
+.hero-title{font-size:clamp(2.7rem,12.5vw,7.4rem);display:flex;justify-content:center;flex-wrap:wrap}
+.hero-title span{
+  display:inline-block;animation:letterPop 2.2s ease-in-out infinite;
+  animation-delay:calc(var(--i) * .09s);
+}
+.hero-title .c1{color:var(--pink)}
+.hero-title .c2{color:var(--lilac)}
+.hero-title .c3{color:var(--mint)}
+.hero-title .c4{color:var(--peach)}
+.name-plate{
+  display:inline-block;margin-top:14px;padding:10px 30px;
+  background:var(--sun);border:3.5px solid var(--ink);border-radius:999px;
+  box-shadow:var(--shadow-sm);
+  font-family:'Baloo 2',cursive;font-weight:800;
+  font-size:clamp(1.25rem,5.4vw,2.3rem);letter-spacing:.02em;
+}
+.duo{display:flex;justify-content:center;align-items:flex-end;gap:clamp(4px,3vw,38px);margin-top:24px;flex-wrap:nowrap}
+.duo figure{width:clamp(128px,31vw,228px);text-align:center;min-width:0}
+.duo svg{width:100%;height:auto;display:block;overflow:visible}
+.tag{
+  display:inline-block;margin-top:10px;padding:5px 15px;border:3px solid var(--ink);
+  border-radius:999px;background:#fff;box-shadow:3px 3px 0 var(--ink);
+  font-family:'Baloo 2',cursive;font-weight:700;font-size:clamp(.72rem,2.4vw,.92rem);
+  white-space:nowrap;
+}
+
+/* ---------- Grades ---------- */
+.row{display:flex;gap:28px;align-items:center;flex-wrap:wrap;justify-content:center}
+.row > *{min-width:0}
+.col{flex:1 1 320px}
+.art{width:100%;height:auto;display:block;overflow:visible}
+
+/* ---------- Gatinhos ---------- */
+.cats{display:flex;justify-content:center;align-items:flex-end;gap:clamp(8px,4vw,46px);flex-wrap:wrap}
+.cats figure{width:clamp(150px,36vw,250px)}
+.cats svg{width:100%;height:auto;display:block;overflow:visible}
+.eye-lid{transform-origin:center;animation:blink 5.2s ease-in-out infinite}
+.tail{animation:tailSwish 2.6s ease-in-out infinite}
+
+/* ---------- Guacamole ---------- */
+.guac-meter{
+  max-width:420px;margin:26px auto 0;background:#fff;border:3.5px solid var(--ink);
+  border-radius:999px;height:34px;box-shadow:var(--shadow-sm);overflow:hidden;position:relative;
+}
+.guac-fill{
+  height:100%;width:0;border-radius:999px;
+  background:repeating-linear-gradient(45deg,var(--avo) 0 14px,var(--avo-dark) 14px 28px);
+  transition:width 2.2s cubic-bezier(.22,1,.36,1);
+}
+.guac-label{
+  position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  font-family:'Baloo 2',cursive;font-weight:800;font-size:.95rem;color:var(--ink);
+}
+
+/* ---------- Cantinho roxo ---------- */
+.army{background:linear-gradient(180deg,transparent,var(--lilac-soft) 22%,var(--lilac-soft) 78%,transparent)}
+.hearts7{display:flex;justify-content:center;gap:clamp(4px,1.8vw,14px);margin-top:22px;flex-wrap:wrap}
+.hearts7 span{font-size:clamp(1.3rem,4.6vw,2rem);animation:beat 2.4s ease-in-out infinite;animation-delay:calc(var(--i)*.16s)}
+
+/* ---------- Cartão de mensagem ---------- */
+.letter{max-width:620px;margin:0 auto;text-align:center}
+.letter p{font-size:clamp(1rem,2.8vw,1.18rem);margin-bottom:14px;color:#4B3C63}
+.sig{font-family:'Baloo 2',cursive;font-weight:800;font-size:1.3rem;color:var(--grape);margin-top:8px}
+
+/* ---------- Revelação no scroll ---------- */
+.rev{opacity:0;transform:translateY(26px) scale(.97);transition:opacity .7s cubic-bezier(.22,1,.36,1),transform .7s cubic-bezier(.22,1,.36,1)}
+.rev.in{opacity:1;transform:none}
+
+footer{text-align:center;padding:46px 20px 60px;position:relative;z-index:2}
+footer p{font-size:.92rem;color:#6B5A85}
+
+/* ---------- Respeito ao movimento reduzido ---------- */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .rev{opacity:1;transform:none}
+  .blob{animation:none}
+}
+</style>
+</head>
+<body>
+
+<div class="blobs" aria-hidden="true">
+  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+</div>
+<canvas id="confetti" aria-hidden="true"></canvas>
+<div id="floaties" aria-hidden="true"></div>
+
+<!-- ====================== HERÓI ====================== -->
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">dia de comemorar · 2026</span>
+
+    <h1 class="display hero-title" aria-label="Parabéns">
+      <span class="c1" style="--i:0">P</span><span class="c2" style="--i:1">A</span><span class="c3" style="--i:2">R</span><span class="c4" style="--i:3">A</span><span class="c1" style="--i:4">B</span><span class="c2" style="--i:5">É</span><span class="c3" style="--i:6">N</span><span class="c4" style="--i:7">S</span>
+    </h1>
+
+    <div class="name-plate float-s">PAOLA MELO 💛</div>
+
+    <p class="lead">Fizeram um site inteirinho só pra te dar os parabéns. Com gatinho, com guacamole e com muito roxo — porque a gente te conhece.</p>
+
+    <div style="margin-top:26px">
+      <button type="button" class="btn" id="boom">🎉 APERTA AQUI</button>
+      <p style="font-size:.84rem;margin-top:12px;color:#7B6A95">(vai explodir, prometo)</p>
+    </div>
+
+    <!-- ---------- A dupla ---------- -->
+    <div class="duo">
+
+      <!-- ===== A morena de curtain bangs ===== -->
+      <figure class="float" style="animation-delay:.3s">
+        <svg viewBox="0 0 200 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Desenho de uma moça morena com franja cortina acenando com um estala-confete">
+          <g stroke="#3A2E4A" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+            <!-- cabelo de trás -->
+            <path fill="#5B3A2E" d="M55 90 C 45 140 44 188 46 218 C 47 232 70 234 71 220 C 70 190 72 148 80 110 Z"/>
+            <path fill="#5B3A2E" d="M145 90 C 155 140 156 188 154 218 C 153 232 130 234 129 220 C 130 190 128 148 120 110 Z"/>
+
+            <!-- blusa -->
+            <path fill="#8FE0C4" d="M100 134 C 74 134 58 150 54 176 C 50 204 50 236 52 254 C 52 260 56 262 62 262 L138 262 C 144 262 148 260 148 254 C 150 236 150 204 146 176 C 142 150 126 134 100 134 Z"/>
+            <path fill="none" d="M86 137 C 92 149 108 149 114 137"/>
+
+            <!-- braços -->
+            <path fill="none" stroke="#3A2E4A" stroke-width="21.5" d="M58 172 C 50 192 48 212 50 228"/>
+            <path fill="none" stroke="#3A2E4A" stroke-width="21.5" d="M142 168 C 158 160 170 144 174 128"/>
+            <circle fill="#3A2E4A" stroke="none" cx="50" cy="234" r="12.6"/>
+            <circle fill="#3A2E4A" stroke="none" cx="176" cy="122" r="12.6"/>
+            <path fill="none" stroke="#FFDCC4" stroke-width="15" d="M58 172 C 50 192 48 212 50 228"/>
+            <path fill="none" stroke="#FFDCC4" stroke-width="15" d="M142 168 C 158 160 170 144 174 128"/>
+            <circle fill="#FFDCC4" stroke="none" cx="50" cy="234" r="9.3"/>
+            <circle fill="#FFDCC4" stroke="none" cx="176" cy="122" r="9.3"/>
+
+            <!-- estala-confete -->
+            <path fill="#FFC48C" d="M170 118 L190 99 L197 112 Z"/>
+            <circle fill="#FF9EC4" cx="199" cy="90" r="3.4" stroke-width="2.6"/>
+            <circle fill="#B89CFF" cx="188" cy="83" r="2.8" stroke-width="2.6"/>
+            <circle fill="#8FE0C4" cx="178" cy="90" r="2.4" stroke-width="2.4"/>
+
+            <!-- pescoço -->
+            <path fill="#FFDCC4" d="M88 116 L88 142 C 88 150 112 150 112 142 L112 116 Z"/>
+
+            <!-- coroa do cabelo -->
+            <ellipse fill="#5B3A2E" cx="100" cy="80" rx="45" ry="47"/>
+            <!-- rosto -->
+            <ellipse fill="#FFDCC4" cx="100" cy="92" rx="36" ry="39"/>
+
+            <!-- franja cortina -->
+            <path fill="#5B3A2E" d="M100 48 C 74 48 62 70 60 98 C 59 110 61 120 65 127 C 65 109 69 92 79 82 C 87 74 94 70 100 66 Z"/>
+            <path fill="#5B3A2E" d="M100 48 C 126 48 138 70 140 98 C 141 110 139 120 135 127 C 135 109 131 92 121 82 C 113 74 106 70 100 66 Z"/>
+
+            <!-- rosto: traços -->
+            <g stroke="none">
+              <ellipse fill="#3A2E4A" class="eye-lid" cx="85" cy="95" rx="5" ry="6.6"/>
+              <ellipse fill="#3A2E4A" class="eye-lid" cx="115" cy="95" rx="5" ry="6.6"/>
+              <circle fill="#fff" cx="86.6" cy="92.4" r="1.9"/>
+              <circle fill="#fff" cx="116.6" cy="92.4" r="1.9"/>
+              <ellipse fill="#FF9EC4" opacity=".72" cx="70" cy="107" rx="9" ry="5.4"/>
+              <ellipse fill="#FF9EC4" opacity=".72" cx="130" cy="107" rx="9" ry="5.4"/>
+            </g>
+            <path fill="none" stroke="#4A3328" stroke-width="3.2" d="M77 81 C 81 77 89 77 93 80"/>
+            <path fill="none" stroke="#4A3328" stroke-width="3.2" d="M107 80 C 111 77 119 77 123 81"/>
+            <path fill="none" stroke-width="2.9" d="M92 109 C 96 116 104 116 108 109"/>
+            <path fill="none" stroke="#8A6450" stroke-width="3" opacity=".55" d="M78 57 C 86 50 98 48 106 51"/>
+          </g>
+        </svg>
+        <figcaption class="tag">a amiga 💚</figcaption>
+      </figure>
+
+      <!-- ===== PAOLA: loira de sobrancelha escura ===== -->
+      <figure class="float" style="animation-delay:0s">
+        <svg viewBox="0 0 200 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Desenho da Paola, loira de sobrancelhas escuras, com chapeuzinho de festa">
+          <g stroke="#3A2E4A" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+
+            <!-- cabelo de trás, com ondas -->
+            <path fill="#F2C96B" d="M54 92 C 41 142 41 192 45 222 C 47 236 72 236 72 222 C 69 192 71 150 80 112 Z"/>
+            <path fill="#F2C96B" d="M146 92 C 159 142 159 192 155 222 C 153 236 128 236 128 222 C 131 192 129 150 120 112 Z"/>
+
+            <!-- blusa -->
+            <path fill="#B89CFF" d="M100 134 C 74 134 58 150 54 176 C 50 204 50 236 52 254 C 52 260 56 262 62 262 L138 262 C 144 262 148 260 148 254 C 150 236 150 204 146 176 C 142 150 126 134 100 134 Z"/>
+            <path fill="none" d="M86 137 C 92 149 108 149 114 137"/>
+            <circle fill="#FFD95C" cx="100" cy="168" r="7" stroke-width="3"/>
+
+            <!-- braços -->
+            <path fill="none" stroke="#3A2E4A" stroke-width="21.5" d="M150 170 C 158 190 160 212 158 228"/>
+            <path fill="none" stroke="#3A2E4A" stroke-width="21.5" d="M58 168 C 42 160 30 144 26 128"/>
+            <circle fill="#3A2E4A" stroke="none" cx="158" cy="234" r="12.6"/>
+            <circle fill="#3A2E4A" stroke="none" cx="24" cy="122" r="12.6"/>
+            <path fill="none" stroke="#FFE3CD" stroke-width="15" d="M150 170 C 158 190 160 212 158 228"/>
+            <path fill="none" stroke="#FFE3CD" stroke-width="15" d="M58 168 C 42 160 30 144 26 128"/>
+            <circle fill="#FFE3CD" stroke="none" cx="158" cy="234" r="9.3"/>
+            <circle fill="#FFE3CD" stroke="none" cx="24" cy="122" r="9.3"/>
+
+            <!-- coraçãozinho na mão -->
+            <path fill="#FF9EC4" stroke-width="3" d="M16 104 C 12 98 3 99 3 107 C 3 114 12 119 16 123 C 20 119 29 114 29 107 C 29 99 20 98 16 104 Z"/>
+
+            <!-- pescoço -->
+            <path fill="#FFE3CD" d="M88 116 L88 142 C 88 150 112 150 112 142 L112 116 Z"/>
+
+            <!-- coroa do cabelo -->
+            <ellipse fill="#F2C96B" cx="100" cy="78" rx="46" ry="48"/>
+            <!-- rosto -->
+            <ellipse fill="#FFE3CD" cx="100" cy="92" rx="36" ry="39"/>
+
+            <!-- franja lateral -->
+            <path fill="#F2C96B" d="M100 44 C 70 44 57 70 58 100 C 62 83 72 68 90 63 C 105 59 119 65 129 78 C 135 86 139 96 141 105 C 144 76 130 44 100 44 Z"/>
+
+            <!-- rosto: traços -->
+            <g stroke="none">
+              <ellipse fill="#3A2E4A" class="eye-lid" cx="85" cy="95" rx="5" ry="6.6"/>
+              <ellipse fill="#3A2E4A" class="eye-lid" cx="115" cy="95" rx="5" ry="6.6"/>
+              <circle fill="#fff" cx="86.6" cy="92.4" r="1.9"/>
+              <circle fill="#fff" cx="116.6" cy="92.4" r="1.9"/>
+              <ellipse fill="#FF9EC4" opacity=".75" cx="70" cy="107" rx="9" ry="5.4"/>
+              <ellipse fill="#FF9EC4" opacity=".75" cx="130" cy="107" rx="9" ry="5.4"/>
+            </g>
+            <!-- SOBRANCELHAS ESCURAS -->
+            <path fill="none" stroke="#3A2E26" stroke-width="4" d="M76 80 C 81 75 90 75 94 79"/>
+            <path fill="none" stroke="#3A2E26" stroke-width="4" d="M106 79 C 110 75 119 75 124 80"/>
+            <path fill="none" stroke-width="2.9" d="M91 108 C 96 117 104 117 109 108"/>
+            <path fill="none" stroke="#FFE19A" stroke-width="3" opacity=".8" d="M76 56 C 85 49 97 47 105 50"/>
+
+            <!-- chapeuzinho de festa -->
+            <path fill="#FF9EC4" d="M110 44 C 124 52 150 54 163 46 L135 2 Z"/>
+            <path fill="none" stroke-width="3" d="M119 33 C 131 39 148 40 156 35"/>
+            <path fill="none" stroke-width="3" d="M126 20 C 135 25 145 26 151 23"/>
+            <circle fill="#8FE0C4" cx="135" cy="2" r="7.5" stroke-width="3"/>
+
+            <!-- brilhos -->
+            <g stroke="none" fill="#FFD95C">
+              <path style="animation:sparkle 2.1s ease-in-out infinite" d="M172 70 l3.4 8 8 3.4 -8 3.4 -3.4 8 -3.4 -8 -8 -3.4 8 -3.4 Z"/>
+              <path style="animation:sparkle 2.1s ease-in-out infinite;animation-delay:.7s" d="M38 42 l2.6 6.2 6.2 2.6 -6.2 2.6 -2.6 6.2 -2.6 -6.2 -6.2 -2.6 6.2 -2.6 Z"/>
+            </g>
+          </g>
+        </svg>
+        <figcaption class="tag">a aniversariante 💜</figcaption>
+      </figure>
+
+    </div>
+  </div>
+</section>
+
+<!-- ====================== OS DOIS FRAJOLAS ====================== -->
+<section>
+  <div class="wrap">
+    <span class="eyebrow rev">a comissão de boas-vindas</span>
+    <h2 class="display rev">Os dois frajolas mandaram miau</h2>
+    <p class="lead rev">Eles acordaram só pra isso. Depois voltaram a dormir, claro.</p>
+
+    <div class="cats rev" style="margin-top:38px">
+
+      <!-- ===== Frajola 1: sentadinho ===== -->
+      <figure class="float" style="animation-delay:.2s">
+        <svg viewBox="0 0 220 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Desenho de um gatinho frajola preto e branco sentado">
+          <g stroke="#3A2E4A" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+
+            <!-- rabo -->
+            <g class="tail" style="transform-origin:160px 186px">
+              <path fill="none" stroke="#2E2838" stroke-width="17" d="M158 184 C 188 182 200 158 192 136 C 187 122 174 119 168 128"/>
+              <circle fill="#FFFDF8" cx="168" cy="128" r="10.5"/>
+            </g>
+
+            <!-- corpo -->
+            <path fill="#2E2838" d="M110 94 C 78 94 62 124 60 162 C 58 188 62 202 70 204 L150 204 C 158 202 162 188 160 162 C 158 124 142 94 110 94 Z"/>
+            <!-- peitinho branco -->
+            <path fill="#FFFDF8" d="M110 112 C 96 112 88 130 88 152 C 88 176 96 194 110 194 C 124 194 132 176 132 152 C 132 130 124 112 110 112 Z"/>
+            <!-- patinhas -->
+            <ellipse fill="#FFFDF8" cx="88" cy="199" rx="15" ry="9"/>
+            <ellipse fill="#FFFDF8" cx="132" cy="199" rx="15" ry="9"/>
+
+            <!-- orelhas -->
+            <path fill="#2E2838" d="M68 46 L62 10 L98 32 Z"/>
+            <path fill="#2E2838" d="M152 46 L158 10 L122 32 Z"/>
+            <path fill="#FF9EC4" stroke-width="2.6" d="M73 41 L70 21 L88 32 Z"/>
+            <path fill="#FF9EC4" stroke-width="2.6" d="M147 41 L150 21 L132 32 Z"/>
+
+            <!-- cabeça -->
+            <ellipse fill="#2E2838" cx="110" cy="72" rx="50" ry="44"/>
+            <!-- mancha branca da testa -->
+            <path fill="#FFFDF8" stroke="none" d="M110 32 C 103 32 99 42 99 56 C 99 68 103 76 110 76 C 117 76 121 68 121 56 C 121 42 117 32 110 32 Z"/>
+            <!-- focinho branco -->
+            <path fill="#FFFDF8" d="M110 72 C 91 72 80 83 80 94 C 80 105 93 112 110 112 C 127 112 140 105 140 94 C 140 83 129 72 110 72 Z"/>
+
+            <!-- olhos -->
+            <g stroke="none">
+              <ellipse fill="#8FE0C4" class="eye-lid" cx="88" cy="64" rx="11.5" ry="13.5"/>
+              <ellipse fill="#8FE0C4" class="eye-lid" cx="132" cy="64" rx="11.5" ry="13.5"/>
+              <ellipse fill="#2E2838" class="eye-lid" cx="88" cy="64" rx="5" ry="10"/>
+              <ellipse fill="#2E2838" class="eye-lid" cx="132" cy="64" rx="5" ry="10"/>
+              <circle fill="#fff" cx="91" cy="59" r="3.2"/>
+              <circle fill="#fff" cx="135" cy="59" r="3.2"/>
+            </g>
+
+            <!-- focinho: nariz e boca -->
+            <path fill="#FF9EC4" stroke-width="2.8" d="M110 90 L103 84 L117 84 Z"/>
+            <path fill="none" stroke-width="2.8" d="M110 92 C 110 99 103 101 99 97"/>
+            <path fill="none" stroke-width="2.8" d="M110 92 C 110 99 117 101 121 97"/>
+            <!-- bigodes -->
+            <g fill="none" stroke-width="2.4" opacity=".85">
+              <path d="M78 88 L54 84"/><path d="M78 95 L54 97"/>
+              <path d="M142 88 L166 84"/><path d="M142 95 L166 97"/>
+            </g>
+            <ellipse fill="#FF9EC4" stroke="none" opacity=".6" cx="70" cy="90" rx="8" ry="5"/>
+            <ellipse fill="#FF9EC4" stroke="none" opacity=".6" cx="150" cy="90" rx="8" ry="5"/>
+          </g>
+        </svg>
+        <figcaption class="tag">frajola nº 1</figcaption>
+      </figure>
+
+      <!-- ===== Frajola 2: pãozinho ===== -->
+      <figure class="float" style="animation-delay:.9s">
+        <svg viewBox="0 0 220 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Desenho de um gatinho frajola preto e branco deitado em formato de pãozinho, de olhinhos fechados">
+          <g stroke="#3A2E4A" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+
+            <!-- rabo enrolado na frente -->
+            <g class="tail" style="transform-origin:58px 182px;animation-delay:.8s">
+              <path fill="none" stroke="#2E2838" stroke-width="16" d="M60 180 C 34 186 26 200 38 206 C 50 211 72 205 84 198"/>
+              <circle fill="#FFFDF8" cx="84" cy="198" r="10"/>
+            </g>
+
+            <!-- corpo pãozinho -->
+            <path fill="#2E2838" d="M110 206 C 56 206 40 182 42 158 C 44 134 66 122 110 122 C 154 122 176 134 178 158 C 180 182 164 206 110 206 Z"/>
+            <!-- peitinho branco -->
+            <path fill="#FFFDF8" d="M110 138 C 98 138 92 154 92 170 C 92 188 100 200 110 200 C 120 200 128 188 128 170 C 128 154 122 138 110 138 Z"/>
+            <!-- patinha de fora -->
+            <ellipse fill="#FFFDF8" cx="139" cy="199" rx="14" ry="8"/>
+
+            <!-- orelhas -->
+            <path fill="#2E2838" d="M72 66 L66 32 L100 52 Z"/>
+            <path fill="#2E2838" d="M148 66 L154 32 L120 52 Z"/>
+            <path fill="#FF9EC4" stroke-width="2.6" d="M77 61 L74 43 L91 52 Z"/>
+            <path fill="#FF9EC4" stroke-width="2.6" d="M143 61 L146 43 L129 52 Z"/>
+
+            <!-- cabeça -->
+            <ellipse fill="#2E2838" cx="110" cy="92" rx="47" ry="41"/>
+            <path fill="#FFFDF8" stroke="none" d="M110 54 C 104 54 100 64 100 77 C 100 88 104 95 110 95 C 116 95 120 88 120 77 C 120 64 116 54 110 54 Z"/>
+            <path fill="#FFFDF8" d="M110 92 C 92 92 82 102 82 112 C 82 122 94 129 110 129 C 126 129 138 122 138 112 C 138 102 128 92 110 92 Z"/>
+
+            <!-- olhinhos felizes -->
+            <path fill="none" stroke-width="4" d="M78 86 C 83 77 93 77 98 86"/>
+            <path fill="none" stroke-width="4" d="M122 86 C 127 77 137 77 142 86"/>
+
+            <path fill="#FF9EC4" stroke-width="2.8" d="M110 108 L103 102 L117 102 Z"/>
+            <path fill="none" stroke-width="2.8" d="M110 110 C 110 117 103 119 99 115"/>
+            <path fill="none" stroke-width="2.8" d="M110 110 C 110 117 117 119 121 115"/>
+            <g fill="none" stroke-width="2.4" opacity=".85">
+              <path d="M80 106 L56 102"/><path d="M80 113 L56 115"/>
+              <path d="M140 106 L164 102"/><path d="M140 113 L164 115"/>
+            </g>
+            <ellipse fill="#FF9EC4" stroke="none" opacity=".6" cx="72" cy="108" rx="8" ry="5"/>
+            <ellipse fill="#FF9EC4" stroke="none" opacity=".6" cx="148" cy="108" rx="8" ry="5"/>
+
+            <!-- zzz -->
+            <g stroke="none" fill="#B89CFF" font-family="'Baloo 2',cursive" font-weight="800">
+              <text x="172" y="46" font-size="20" style="animation:sparkle 2.6s ease-in-out infinite">z</text>
+              <text x="188" y="28" font-size="15" style="animation:sparkle 2.6s ease-in-out infinite;animation-delay:.5s">z</text>
+            </g>
+          </g>
+        </svg>
+        <figcaption class="tag">frajola nº 2</figcaption>
+      </figure>
+
+    </div>
+  </div>
+</section>
+
+<!-- ====================== GUACAMOLE ====================== -->
+<section>
+  <div class="wrap">
+    <span class="eyebrow rev">o buffet oficial</span>
+    <h2 class="display rev">E tem guacamole 🥑</h2>
+    <p class="lead rev">Porque parabéns sem guacamole é só uma segunda-feira com bexiga.</p>
+
+    <div class="card tilt-l rev" style="margin-top:36px;max-width:760px;margin-left:auto;margin-right:auto">
+      <svg class="art" viewBox="0 0 340 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Desenho de uma tigela de guacamole com nachos, um abacate sorridente e um gomo de limão">
+        <g stroke="#3A2E4A" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+
+          <!-- nachos espetados -->
+          <path fill="#FFC87A" d="M196 60 L236 96 L186 104 Z"/>
+          <path fill="none" stroke-width="2.4" opacity=".55" d="M204 76 L218 88"/>
+          <path fill="#FFC87A" d="M232 78 L262 112 L218 112 Z"/>
+          <path fill="none" stroke-width="2.4" opacity=".55" d="M236 94 L248 104"/>
+
+          <!-- tigela -->
+          <path fill="#E88A5C" d="M48 126 C 48 192 96 226 170 226 C 244 226 292 192 292 126 Z"/>
+          <path fill="none" stroke-width="3" opacity=".45" d="M74 160 C 92 196 134 212 170 212"/>
+          <ellipse fill="#F4A478" cx="170" cy="126" rx="122" ry="30"/>
+
+          <!-- guacamole -->
+          <ellipse fill="#9CC75A" cx="170" cy="126" rx="108" ry="24"/>
+          <g stroke="none">
+            <ellipse fill="#7FAE42" cx="130" cy="122" rx="16" ry="7"/>
+            <ellipse fill="#7FAE42" cx="196" cy="131" rx="19" ry="7.5"/>
+            <ellipse fill="#7FAE42" cx="166" cy="136" rx="13" ry="5.5"/>
+            <ellipse fill="#B6DC7C" cx="152" cy="118" rx="12" ry="5"/>
+            <circle fill="#FF7A6B" cx="112" cy="130" r="5"/>
+            <circle fill="#FF7A6B" cx="214" cy="120" r="4.4"/>
+            <circle fill="#FF7A6B" cx="178" cy="117" r="4"/>
+            <path fill="#4E8C2A" d="M146 131 c 5 -4 11 -3 13 1 c -5 4 -11 3 -13 -1 Z"/>
+            <path fill="#4E8C2A" d="M202 140 c 5 -4 11 -3 13 1 c -5 4 -11 3 -13 -1 Z"/>
+          </g>
+
+          <!-- abacate fofo -->
+          <g class="float-s" style="transform-origin:62px 150px">
+            <path fill="#6FA03C" d="M62 72 C 40 72 28 96 28 122 C 28 152 43 174 62 174 C 81 174 96 152 96 122 C 96 96 84 72 62 72 Z"/>
+            <path fill="#D4E99C" d="M62 84 C 46 84 38 102 38 122 C 38 146 49 163 62 163 C 75 163 86 146 86 122 C 86 102 78 84 62 84 Z"/>
+            <circle fill="#C08A4A" cx="62" cy="126" r="19"/>
+            <g stroke="none">
+              <circle fill="#3A2E4A" cx="55" cy="123" r="2.9"/>
+              <circle fill="#3A2E4A" cx="69" cy="123" r="2.9"/>
+              <ellipse fill="#FF9EC4" opacity=".7" cx="48" cy="131" rx="5" ry="3"/>
+              <ellipse fill="#FF9EC4" opacity=".7" cx="76" cy="131" rx="5" ry="3"/>
+            </g>
+            <path fill="none" stroke-width="2.6" d="M57 132 C 59 136 65 136 67 132"/>
+          </g>
+
+          <!-- gomo de limão -->
+          <g class="float-s" style="animation-delay:1.1s;transform-origin:292px 180px">
+            <path fill="#C7E85A" d="M268 196 C 268 174 286 158 308 158 L308 196 Z"/>
+            <path fill="#E6F6A8" stroke-width="2.6" d="M276 193 C 276 177 290 166 305 166 L305 193 Z"/>
+            <path fill="none" stroke-width="2.2" opacity=".6" d="M305 180 L283 180 M305 173 L290 170 M305 187 L285 190"/>
+          </g>
+
+          <!-- brilhos -->
+          <g stroke="none" fill="#FFD95C">
+            <path style="animation:sparkle 2.3s ease-in-out infinite" d="M110 58 l3.4 8 8 3.4 -8 3.4 -3.4 8 -3.4 -8 -8 -3.4 8 -3.4 Z"/>
+            <path style="animation:sparkle 2.3s ease-in-out infinite;animation-delay:.8s" d="M292 92 l2.8 6.6 6.6 2.8 -6.6 2.8 -2.8 6.6 -2.8 -6.6 -6.6 -2.8 6.6 -2.8 Z"/>
+            <path style="animation:sparkle 2.3s ease-in-out infinite;animation-delay:1.4s" d="M150 76 l2.4 5.6 5.6 2.4 -5.6 2.4 -2.4 5.6 -2.4 -5.6 -5.6 -2.4 5.6 -2.4 Z"/>
+          </g>
+        </g>
+      </svg>
+
+      <div class="guac-meter" id="meter">
+        <div class="guac-fill" id="guacFill"></div>
+        <div class="guac-label" id="guacLabel">nível de guacamole: 0%</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====================== CANTINHO ROXO ====================== -->
+<section class="army">
+  <div class="wrap">
+    <span class="eyebrow rev">som ligado, por favor</span>
+    <h2 class="display rev">ARMY desde sempre 💜</h2>
+    <p class="lead rev">Sete coraçãozinhos ali embaixo. Não foi coincidência, foi recado.</p>
+
+    <div class="rev" style="max-width:560px;margin:30px auto 0">
+      <svg class="art" viewBox="0 0 340 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Desenho de um palquinho roxo com refletores e um microfone">
+        <!-- refletores -->
+        <g stroke="none" fill="#B89CFF">
+          <path style="animation:beamPulse 2.8s ease-in-out infinite" d="M76 0 L34 184 L118 184 Z"/>
+          <path style="animation:beamPulse 2.8s ease-in-out infinite;animation-delay:1.4s" d="M264 0 L222 184 L306 184 Z"/>
+        </g>
+
+        <g stroke="#3A2E4A" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+          <!-- palco -->
+          <path fill="#7B5BD6" d="M40 180 L300 180 L300 198 C 300 212 266 218 170 218 C 74 218 40 212 40 198 Z"/>
+          <ellipse fill="#C8B2FF" cx="170" cy="180" rx="130" ry="20"/>
+
+          <!-- microfone -->
+          <ellipse fill="#3A2E4A" cx="170" cy="176" rx="30" ry="8"/>
+          <path fill="none" stroke-width="6" d="M170 174 L170 100"/>
+          <path fill="#5B4A6E" d="M162 100 L178 100 L175 116 L165 116 Z"/>
+          <ellipse fill="#8FE0C4" cx="170" cy="82" rx="16" ry="20"/>
+          <g fill="none" stroke-width="2.2" opacity=".6">
+            <path d="M156 76 L184 76"/><path d="M156 84 L184 84"/><path d="M159 92 L181 92"/>
+          </g>
+
+          <!-- notinhas -->
+          <g class="float-s" style="transform-origin:80px 90px">
+            <ellipse fill="#FF9EC4" cx="74" cy="100" rx="9" ry="6.5" transform="rotate(-18 74 100)"/>
+            <path fill="none" stroke-width="3.4" d="M82 98 L82 66"/>
+            <path fill="none" stroke-width="3.4" d="M82 66 C 94 68 98 78 94 88"/>
+          </g>
+          <g class="float-s" style="transform-origin:262px 76px;animation-delay:.9s">
+            <ellipse fill="#8FE0C4" cx="256" cy="86" rx="8" ry="6" transform="rotate(-18 256 86)"/>
+            <path fill="none" stroke-width="3.2" d="M263 84 L263 56"/>
+            <path fill="none" stroke-width="3.2" d="M263 56 C 274 58 277 67 274 76"/>
+          </g>
+
+          <!-- confetinho no palco -->
+          <g stroke-width="2.6">
+            <rect fill="#FFD95C" x="104" y="166" width="9" height="6" rx="2" transform="rotate(-16 104 166)"/>
+            <rect fill="#FF9EC4" x="216" y="170" width="9" height="6" rx="2" transform="rotate(22 216 170)"/>
+            <rect fill="#8FE0C4" x="144" y="188" width="8" height="5.5" rx="2" transform="rotate(-8 144 188)"/>
+          </g>
+        </g>
+
+        <!-- brilhos -->
+        <g stroke="none" fill="#FFD95C">
+          <path style="animation:sparkle 2.2s ease-in-out infinite" d="M300 44 l3.4 8 8 3.4 -8 3.4 -3.4 8 -3.4 -8 -8 -3.4 8 -3.4 Z"/>
+          <path style="animation:sparkle 2.2s ease-in-out infinite;animation-delay:.9s" d="M34 52 l2.8 6.6 6.6 2.8 -6.6 2.8 -2.8 6.6 -2.8 -6.6 -6.6 -2.8 6.6 -2.8 Z"/>
+        </g>
+      </svg>
+    </div>
+
+    <div class="hearts7 rev" aria-label="sete corações roxos">
+      <span style="--i:0">💜</span><span style="--i:1">💜</span><span style="--i:2">💜</span>
+      <span style="--i:3">💜</span><span style="--i:4">💜</span><span style="--i:5">💜</span>
+      <span style="--i:6">💜</span>
+    </div>
+    <p class="lead rev" style="margin-top:18px;font-family:'Baloo 2',cursive;font-weight:700;font-size:clamp(1.05rem,3.4vw,1.4rem);color:var(--grape)">borahae, Paola 💜</p>
+  </div>
+</section>
+
+<!-- ====================== O CARTÃO ====================== -->
+<section>
+  <div class="wrap">
+    <div class="card tilt-r rev letter" style="padding:clamp(26px,5vw,46px)">
+      <div style="font-size:2.4rem;line-height:1" class="float-s">💌</div>
+      <h2 class="display" style="font-size:clamp(1.6rem,5vw,2.4rem);margin:12px 0 18px">Um recadinho</h2>
+
+      <p>Paola, que esse ano novo da sua vida venha com tudo aquilo que você já merecia no ano passado — e com juros.</p>
+      <p>Que o guacamole nunca acabe no meio da tigela. Que os frajolas derrubem só as coisas sem importância. Que as músicas que você ama toquem sempre na hora certa.</p>
+      <p>E que você continue sendo essa pessoa que entra na sala e o ambiente inteiro melhora, sem nem perceber que fez isso.</p>
+      <p style="font-weight:700;color:var(--grape)">Parabéns, loira de sobrancelha escura mais linda que existe. 💜</p>
+
+      <p class="sig">com muito carinho 🎉</p>
+
+      <div style="margin-top:26px">
+        <button type="button" class="btn lilac" id="boom2">💥 MAIS CONFETE!!!</button>
+        <p id="counter" style="font-size:.84rem;margin-top:12px;color:#7B6A95">nenhuma explosão ainda 👀</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>feito com 💜, dois frajolas e muito guacamole</p>
+  <p style="margin-top:6px;font-size:.82rem;opacity:.75">para a Paola Melo · 2026</p>
+</footer>
+
+<script>
+(function(){
+  'use strict';
+  var REDUCED = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ================= CONFETE ================= */
+  var cv  = document.getElementById('confetti');
+  var ctx = cv.getContext ? cv.getContext('2d') : null;
+  var W = 0, H = 0, parts = [], running = false;
+  var COLORS = ['#FF9EC4','#B89CFF','#8FE0C4','#FFC48C','#FFD95C','#7B5BD6','#FFFFFF','#FF7A6B'];
+  var SHAPES = ['rect','rect','circle','heart','star','ribbon'];
+
+  function resize(){
+    if(!ctx) return;
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    W = window.innerWidth; H = window.innerHeight;
+    cv.width = W * dpr; cv.height = H * dpr;
+    cv.style.width = W + 'px'; cv.style.height = H + 'px';
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+  resize();
+  window.addEventListener('resize', resize);
+
+  function rnd(a, b){ return a + Math.random() * (b - a); }
+
+  function drawHeart(c, s){
+    c.beginPath();
+    c.moveTo(0, s * .3);
+    c.bezierCurveTo(0, -s * .12, -s, -s * .16, -s, s * .26);
+    c.bezierCurveTo(-s, s * .72, 0, s * .98, 0, s * 1.24);
+    c.bezierCurveTo(0, s * .98, s, s * .72, s, s * .26);
+    c.bezierCurveTo(s, -s * .16, 0, -s * .12, 0, s * .3);
+    c.closePath(); c.fill();
+  }
+  function drawStar(c, r){
+    c.beginPath();
+    for (var i = 0; i < 10; i++){
+      var a = Math.PI / 5 * i - Math.PI / 2;
+      var rr = (i % 2) ? r * .44 : r;
+      c.lineTo(Math.cos(a) * rr, Math.sin(a) * rr);
+    }
+    c.closePath(); c.fill();
+  }
+
+  function burst(x, y, n, power, spreadUp){
+    if (REDUCED || !ctx) return;
+    for (var i = 0; i < n; i++){
+      var ang = spreadUp
+        ? (-Math.PI / 2) + rnd(-0.95, 0.95)
+        : rnd(0, Math.PI * 2);
+      var sp = rnd(power * .35, power);
+      parts.push({
+        x: x, y: y,
+        vx: Math.cos(ang) * sp,
+        vy: Math.sin(ang) * sp,
+        rot: rnd(0, Math.PI * 2),
+        vr: rnd(-.26, .26),
+        w: rnd(7, 14), h: rnd(5, 11),
+        color: COLORS[(Math.random() * COLORS.length) | 0],
+        shape: SHAPES[(Math.random() * SHAPES.length) | 0],
+        life: 0, max: rnd(110, 210),
+        wob: rnd(0, 6.28)
+      });
+    }
+    if (parts.length > 1400) parts.splice(0, parts.length - 1400);
+    start();
+  }
+
+  function tick(){
+    if(!ctx){ running = false; return; }
+    ctx.clearRect(0, 0, W, H);
+    for (var i = parts.length - 1; i >= 0; i--){
+      var p = parts[i];
+      p.vy += 0.30;
+      p.vx *= 0.986; p.vy *= 0.986;
+      p.x += p.vx + Math.sin(p.life * 0.055 + p.wob) * 0.85;
+      p.y += p.vy;
+      p.rot += p.vr;
+      p.life++;
+
+      var t = p.life / p.max;
+      var alpha = t > .72 ? Math.max(0, 1 - (t - .72) / .28) : 1;
+
+      ctx.save();
+      ctx.globalAlpha = alpha;
+      ctx.translate(p.x, p.y);
+      ctx.rotate(p.rot);
+      ctx.fillStyle = p.color;
+      if (p.shape === 'circle'){
+        ctx.beginPath(); ctx.arc(0, 0, p.w * .42, 0, 6.2832); ctx.fill();
+      } else if (p.shape === 'heart'){
+        drawHeart(ctx, p.w * .46);
+      } else if (p.shape === 'star'){
+        drawStar(ctx, p.w * .62);
+      } else if (p.shape === 'ribbon'){
+        ctx.scale(1, Math.sin(p.life * .14 + p.wob));
+        ctx.fillRect(-p.w / 2, -p.h / 2, p.w * 1.5, p.h * .7);
+      } else {
+        ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+      }
+      ctx.restore();
+
+      if (p.life > p.max || p.y > H + 60) parts.splice(i, 1);
+    }
+    if (parts.length) requestAnimationFrame(tick);
+    else { running = false; ctx.clearRect(0, 0, W, H); }
+  }
+  function start(){ if(!running){ running = true; requestAnimationFrame(tick); } }
+
+  /* ================= A EXPLOSÃO ================= */
+  var count = 0;
+  var counter = document.getElementById('counter');
+
+  function celebrate(origin){
+    count++;
+    if (origin && origin.getBoundingClientRect){
+      var r = origin.getBoundingClientRect();
+      burst(r.left + r.width / 2, r.top + r.height / 2, 120, 19, true);
+    }
+    burst(0, H * 0.95, 70, 22, true);
+    burst(W, H * 0.95, 70, 22, true);
+    setTimeout(function(){ burst(W * .5, H * .42, 110, 16, false); }, 140);
+    setTimeout(function(){ burst(W * .22, H * .3, 60, 14, false); }, 320);
+    setTimeout(function(){ burst(W * .78, H * .3, 60, 14, false); }, 440);
+
+    var t = document.querySelector('.hero-title');
+    var n = document.querySelector('.name-plate');
+    [t, n].forEach(function(el){
+      if(!el) return;
+      el.classList.remove('shake');
+      void el.offsetWidth;
+      el.classList.add('shake');
+    });
+
+    if (counter){
+      var msg;
+      if (count === 1) msg = '1 explosão! pode continuar 🎊';
+      else if (count < 5) msg = count + ' explosões 🎊';
+      else if (count < 10) msg = count + ' explosões — a Paola merece todas';
+      else if (count < 20) msg = count + ' explosões?! tá se divertindo, hein 😂';
+      else msg = count + ' explosões. você venceu, pode parar 🏆';
+      counter.textContent = msg;
+    }
+  }
+
+  var b1 = document.getElementById('boom');
+  var b2 = document.getElementById('boom2');
+  if (b1) b1.addEventListener('click', function(){ celebrate(b1); });
+  if (b2) b2.addEventListener('click', function(){ celebrate(b2); });
+
+  /* explosão de boas-vindas */
+  window.addEventListener('load', function(){
+    setTimeout(function(){
+      burst(W * .5, H * .3, 130, 17, false);
+      burst(0, H * .9, 55, 20, true);
+      burst(W, H * .9, 55, 20, true);
+    }, 700);
+  });
+
+  /* ================= COISINHAS FLUTUANDO ================= */
+  (function(){
+    var box = document.getElementById('floaties');
+    if (!box || REDUCED) return;
+    var EMO = ['💜','🎉','🥑','🐾','✨','🎈','💛','🎊','🩷','🐱','💚','⭐'];
+    for (var i = 0; i < 16; i++){
+      var s = document.createElement('span');
+      s.className = 'floaty';
+      s.textContent = EMO[(Math.random() * EMO.length) | 0];
+      s.style.left = rnd(1, 95).toFixed(2) + 'vw';
+      s.style.bottom = '-12vh';
+      s.style.fontSize = rnd(1.0, 2.1).toFixed(2) + 'rem';
+      s.style.animationDuration = rnd(15, 30).toFixed(1) + 's';
+      s.style.animationDelay = (-rnd(0, 26)).toFixed(1) + 's';
+      box.appendChild(s);
+    }
+  })();
+
+  /* ================= REVELAÇÃO NO SCROLL ================= */
+  (function(){
+    var items = [].slice.call(document.querySelectorAll('.rev'));
+    if (!items.length) return;
+    if (!('IntersectionObserver' in window) || REDUCED){
+      items.forEach(function(el){ el.classList.add('in'); });
+      return;
+    }
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+    items.forEach(function(el, i){
+      el.style.transitionDelay = (Math.min(i, 4) * 70) + 'ms';
+      io.observe(el);
+    });
+    /* rede de segurança: nada fica invisível */
+    setTimeout(function(){ items.forEach(function(el){ el.classList.add('in'); }); }, 7000);
+  })();
+
+  /* ================= MEDIDOR DE GUACAMOLE ================= */
+  (function(){
+    var meter = document.getElementById('meter');
+    var fill  = document.getElementById('guacFill');
+    var label = document.getElementById('guacLabel');
+    if (!meter || !fill || !label) return;
+
+    function run(){
+      fill.style.width = '100%';
+      var v = 0;
+      var id = setInterval(function(){
+        v += 4;
+        if (v >= 100){ v = 100; clearInterval(id); label.textContent = 'nível de guacamole: 100% 🥑'; }
+        else label.textContent = 'nível de guacamole: ' + v + '%';
+      }, 42);
+    }
+    if (!('IntersectionObserver' in window)){ run(); return; }
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if (e.isIntersecting){ run(); io.disconnect(); } });
+    }, { threshold: .5 });
+    io.observe(meter);
+  })();
+
+  /* ================= TECLA DE ATALHO ================= */
+  document.addEventListener('keydown', function(e){
+    if (e.key === ' ' && e.target === document.body){ e.preventDefault(); celebrate(b1); }
+  });
+
+})();
+</script>
+</body>
+</html>
